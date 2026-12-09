@@ -1,0 +1,70 @@
+# ===== THE ONLY FILE YOU EDIT. Edit it right on github.com (pencil icon). =====
+# No passwords or keys are needed anywhere in this project.
+# "boost" = extra ranking weight. Marketing-media sources get 8, general BFSI trade sites get 4.
+# If a feed shows red in "Feed health", fix or delete its line.
+
+# 1) Direct feeds
+feeds:
+  - {name: Social Samosa, url: "https://www.socialsamosa.com/rss", boost: 8}
+  - {name: ET BFSI Latest, url: "https://bfsi.economictimes.indiatimes.com/rss/lateststories", boost: 4}
+  - {name: ET BFSI Recent, url: "https://bfsi.economictimes.indiatimes.com/rss/recentstories", boost: 4}
+  - {name: ET BFSI Top Stories, url: "https://bfsi.economictimes.indiatimes.com/rss/topstories", boost: 4}
+  - {name: ET BFSI Editors View, url: "https://bfsi.economictimes.indiatimes.com/rss/editors-view", boost: 4}
+  - {name: BFSInxt, url: "https://bfsinxt.com/feed/", boost: 4}
+  - {name: Elets BFSI, url: "https://bfsi.eletsonline.com/feed/", boost: 4}
+
+# 2) Marketing-focused searches limited to the boss's websites (found via Google News)
+site_searches:
+  - {name: "ET BFSI: marketing", query: "site:bfsi.economictimes.indiatimes.com marketing OR campaign OR brand OR advertising", boost: 8}
+  - {name: "Impact: BFSI", query: "site:impactonnet.com BFSI", boost: 8}
+  - {name: "Impact: banks and insurers", query: "site:impactonnet.com bank OR insurance OR fintech", boost: 8}
+  - {name: "exchange4media: BFSI", query: "site:exchange4media.com BFSI", boost: 8}
+  - {name: "exchange4media: banks and insurers", query: "site:exchange4media.com bank OR insurance campaign", boost: 8}
+  - {name: "Social Samosa: BFSI", query: "site:socialsamosa.com BFSI", boost: 8}
+
+# 3) Extra trend signals from Google News (add any topic by adding a phrase)
+google_news_searches:
+  - BFSI marketing India
+  - bank advertising campaign India
+  - insurance brand campaign India
+  - fintech brand campaign India
+  - mutual fund advertising India
+  - BFSI influencer marketing
+  - bank CMO India
+  - AI in BFSI marketing
+  - BFSI brand trust
+  - ASCI financial advertising
+
+# A story must be about BFSI (at least one of these words) ...
+bfsi_words: [bfsi, bank, insur, nbfc, fintech, mutual fund, loan, lend, credit, debit, upi, payment, rbi, sebi, irdai, wealth, investment, pension, financ, neobank, amc, broker, demat, sip]
+
+# ... AND about marketing: at least ONE strong word, or at least TWO weak words
+marketing_strong: [marketing, campaign, advertis, ad film, tvc, brand ambassador, influencer, cmo, chief marketing, rebrand, brand refresh, brand identity, brand film, sponsorship, endorsement, jingle, tagline, creative agency, media agency, pr agency, media mandate, performance marketing, customer acquisition, martech, ad spend, ooh]
+marketing_weak: [brand, creative, media, content, engagement, awareness, loyalty, reputation, communications, social media, customer experience, personalisation, mandate, agency, pr, ambassador, community]
+
+# "Industry-specific" sections: the BFSI segment a story is about
+segments:
+  Banking: [bank, banking, neobank, rbi]
+  Insurance: [insur, irdai, lic, policybazaar, health cover, term plan]
+  Fintech & Payments: [fintech, upi, payment, paytm, phonepe, wallet, bnpl, razorpay]
+  Lending & NBFC: [nbfc, loan, lend, credit card, emi, home finance]
+  Investing & Wealth: [mutual fund, sip, wealth, investment, broker, demat, pension, nps, amc, sebi]
+
+# Marketing themes shown as tags on each story
+themes:
+  Campaigns & Creative: [campaign, ad film, creative, tvc, ooh, outdoor, tagline, jingle]
+  Brand & Trust: [brand, trust, reputation, familiarity, loyalty, positioning, rebrand, identity]
+  Digital, Social & Influencer: [digital, social media, influencer, creator, instagram, youtube, performance marketing, content, community]
+  AI & MarTech: [ai, agentic, genai, martech, automation, personalisation, analytics, chatbot]
+  Agencies, PR & People: [agency, mandate, pr, appoints, appointed, joins, cmo, chief marketing, promoted]
+  Advertising Rules & Ethics: [asci, misleading, guidelines, advertising standards, ccpa, disclosure, mis-selling, dark pattern]
+  Research & Reports: [report, survey, study, research, insights, trends]
+
+# The "Secondary topics" section shows stories with any of these themes, or any priority word
+secondary_themes: [Advertising Rules & Ethics, Research & Reports, AI & MarTech, "Agencies, PR & People"]
+priority_words: [asci, guidelines, misleading, regulation, report, survey, study, mandate, appoints, award, rebrand, warning]
+
+max_age_days: 7
+top_count: 5
+per_segment: 3
+secondary_count: 10
