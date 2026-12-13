@@ -1,6 +1,21 @@
 {
- "updated": "12 Dec 2026, 09:17 PM IST",
+ "updated": "13 Dec 2026, 08:12 PM IST",
  "top": [
+  {
+   "title": "Business Bank Account for an Advertising Agency Paid in USD (2026)",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8wbHZIQkx4OUNHOEhlSUhBa1RHb0RnTldjUnVVOUVEWXpoVXpIQzFscmZ0bUxaY19NRklXUzV0UzNiVHRuSUc1ZnRiVmYwSU5GeXVXNzVVTlRFa1JDTFRndzhwcWUzTTI3ZU5ZMHZpTmVELXljbld4SWRwYkc?oc=5",
+   "sources": [
+    "OneSafe"
+   ],
+   "source_count": 1,
+   "category": "Banking",
+   "themes": [
+    "Agencies, PR & People"
+   ],
+   "important": true,
+   "age_hours": 14,
+   "score": 17.1
+  },
   {
    "title": "Generali Central Life Insurance partners with Posterscope India for interactive ‘The Bada Socho Cube’ OOH Campaign in Mumbai",
    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONi1nUzZDM0QzY1dIWEdxOXBieDhJMHJDUVlOcjY5MnNGcENIU3d6aVZGZk5MdnhLdndoRVFTcnU2dlZlSzdPMmNGMnNqR3BzcXhWTzQycGQwWjBPbnNIVUhjSWt1SV94T0YySlRmbTY4NGQ3UnBTYlBhc1JkaWdKMDh3NW8wQU02ekZYSVNIaXctVUpHWE9kaEZiUFJXRlJZUEZyU1ZDa0NKWmgzc0F4NU56azVDUjk1c2lnQWRiYXJiX1JnOTZNLWlHcUEyRS1pTkFRVjF3aDF3Vzk3SnpjVGE0OFR2UQ?oc=5",
@@ -13,55 +28,8 @@
     "Campaigns & Creative"
    ],
    "important": false,
-   "age_hours": 9,
-   "score": 23.7
-  },
-  {
-   "title": "PIB Fact check warns against fake claims on new currency notes, says no RBI announcement",
-   "url": "https://bfsi.economictimes.indiatimes.com/articles/pib-fact-check-warns-against-fake-claims-on-new-currency-notes-says-no-rbi-announcement/136648588",
-   "sources": [
-    "ET BFSI Latest",
-    "ET BFSI Recent"
-   ],
-   "source_count": 2,
-   "category": "Banking",
-   "themes": [
-    "Digital, Social & Influencer"
-   ],
-   "important": false,
-   "age_hours": 31,
-   "score": 20.0
-  },
-  {
-   "title": "IndusInd General Insurance launches wedding insurance cover",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeXZSZUN2T3liRy03MWhNeHFoT25yX0w0QkR2T3RCZml0VU9weExLNlYyaFhMb1NibVI3ek9rREpMNUZycnZKdzNQTHVvdGxOSXAxcHBPMmlqSUtnWjZuZ0R3QlBRZzNaVF91bVU5aUhqVzZfb0p1TVNmWWtPNWdQa2Rid0IzSTJhWVB2ay1yWkVGUlBRYUFKNmhLbnFPX281a25YbHVhMkVSSVpUOHMwaWtfcl84ZFliX043S0dGMFk?oc=5",
-   "sources": [
-    "Campaign India"
-   ],
-   "source_count": 1,
-   "category": "Insurance",
-   "themes": [
-    "Campaigns & Creative"
-   ],
-   "important": false,
-   "age_hours": 11,
-   "score": 18.0
-  },
-  {
-   "title": "WPP Media’s new handbook maps 12 marketing questions amid AI-led changes",
-   "url": "https://www.socialsamosa.com/industry-updates/wpp-media-handbook-maps-12-marketing-questions-amid-ai-led-changes-12896253",
-   "sources": [
-    "Social Samosa"
-   ],
-   "source_count": 1,
-   "category": "Investing & Wealth",
-   "themes": [
-    "Campaigns & Creative",
-    "Brand & Trust"
-   ],
-   "important": true,
-   "age_hours": 51,
-   "score": 16.1
+   "age_hours": 32,
+   "score": 16.9
   },
   {
    "title": "Policybazaar ropes in The Great Khali for motor insurance comparison campaign",
@@ -76,28 +44,44 @@
     "Campaigns & Creative"
    ],
    "important": false,
-   "age_hours": 81,
-   "score": 16.0
+   "age_hours": 104,
+   "score": 13.6
+  },
+  {
+   "title": "WPP Media’s new handbook maps 12 marketing questions amid AI-led changes",
+   "url": "https://www.socialsamosa.com/industry-updates/wpp-media-handbook-maps-12-marketing-questions-amid-ai-led-changes-12896253",
+   "sources": [
+    "Social Samosa"
+   ],
+   "source_count": 1,
+   "category": "Investing & Wealth",
+   "themes": [
+    "Campaigns & Creative",
+    "Brand & Trust"
+   ],
+   "important": true,
+   "age_hours": 74,
+   "score": 13.0
+  },
+  {
+   "title": "Care Health Insurance features Anil Kumble in new campaign",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNY0g0VkMzNExuY01KSUNCYlZ2WnA2M3VUaU5lSjVpeGtxQTdqWTR1UFU3WUZZQzFpTUNyQWRtNEF4SlpSdW5Wc2tJUW5YRVBEa2pVQ0NFUVlQZHRpaTNmTGFxV1V0ajQ0dG1lcXZjVXFCa1k3Zk5hYmVKQXBxbXc2VERVLVNzaVJacmJfMnhSa2gtRUxJN3k5bXYtWVpYbnNkVGh5U0xCTURfTlNhZDMyQTVGNGFEQlBOWTF4Sm5XZw?oc=5",
+   "sources": [
+    "Campaign India"
+   ],
+   "source_count": 1,
+   "category": "Insurance",
+   "themes": [
+    "Campaigns & Creative"
+   ],
+   "important": false,
+   "age_hours": 47,
+   "score": 11.1
   }
  ],
  "industry": {
   "Banking": [],
   "Insurance": [
-   {
-    "title": "Care Health Insurance features Anil Kumble in new campaign",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNY0g0VkMzNExuY01KSUNCYlZ2WnA2M3VUaU5lSjVpeGtxQTdqWTR1UFU3WUZZQzFpTUNyQWRtNEF4SlpSdW5Wc2tJUW5YRVBEa2pVQ0NFUVlQZHRpaTNmTGFxV1V0ajQ0dG1lcXZjVXFCa1k3Zk5hYmVKQXBxbXc2VERVLVNzaVJacmJfMnhSa2gtRUxJN3k5bXYtWVpYbnNkVGh5U0xCTURfTlNhZDMyQTVGNGFEQlBOWTF4Sm5XZw?oc=5",
-    "sources": [
-     "Campaign India"
-    ],
-    "source_count": 1,
-    "category": "Insurance",
-    "themes": [
-     "Campaigns & Creative"
-    ],
-    "important": false,
-    "age_hours": 24,
-    "score": 14.6
-   },
    {
     "title": "Zurich Kotak General Insurance launches 'We don't Just cover, We Care' campaign",
     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPX1NWb1dNcWVQdEI5NUlzZkJlaVFpeGpFYWJRTHhHdEJtRVFBWDJydU9KRnNOUVpacGtIWmdUWVIwSmhRNHNRZHRFZUs5dFNIendZYVdxdEhtSWJPcW9EeWRoVWh4T19MWFZmZWZWTVB0TnJVbUJ2TFZQMHRKcU1UOXM4MHdxYmpIUjhVdWhaclBIYkVCWGlMemtuVEQwQVU4MWhlb2I3YWR6Q2p6OHR2SlhYN0Q3enV0WUs0aG9POG1TQWdTakJZcWxmVQ?oc=5",
@@ -110,8 +94,8 @@
      "Campaigns & Creative"
     ],
     "important": false,
-    "age_hours": 104,
-    "score": 9.5
+    "age_hours": 127,
+    "score": 8.2
    }
   ],
   "Fintech & Payments": [],
@@ -130,8 +114,8 @@
      "Brand & Trust"
     ],
     "important": false,
-    "age_hours": 78,
-    "score": 12.5
+    "age_hours": 101,
+    "score": 10.6
    }
   ],
   "Cross-industry": [
@@ -147,8 +131,8 @@
      "Campaigns & Creative"
     ],
     "important": false,
-    "age_hours": 28,
-    "score": 12.1
+    "age_hours": 50,
+    "score": 9.3
    },
    {
     "title": "VMS Group names Sumit Lal as Group CEO",
@@ -162,8 +146,8 @@
      "Agencies, PR & People"
     ],
     "important": true,
-    "age_hours": 78,
-    "score": 10.3
+    "age_hours": 101,
+    "score": 8.7
    },
    {
     "title": "NatWest and FUEL Launch Future Finance Academy",
@@ -175,8 +159,8 @@
     "category": "Cross-industry",
     "themes": [],
     "important": false,
-    "age_hours": 30,
-    "score": 9.9
+    "age_hours": 53,
+    "score": 7.6
    }
   ]
  },
@@ -193,8 +177,8 @@
     "Research & Reports"
    ],
    "important": true,
-   "age_hours": 108,
-   "score": 8.3
+   "age_hours": 131,
+   "score": 7.3
   }
  ],
  "feed_status": [
@@ -241,7 +225,7 @@
   {
    "name": "Impact: BFSI",
    "ok": true,
-   "note": "2 items"
+   "note": "1 items"
   },
   {
    "name": "Impact: banks and insurers",
@@ -266,12 +250,12 @@
   {
    "name": "Google News: BFSI marketing India",
    "ok": true,
-   "note": "6 items"
+   "note": "2 items"
   },
   {
    "name": "Google News: bank advertising campaign India",
    "ok": true,
-   "note": "12 items"
+   "note": "9 items"
   },
   {
    "name": "Google News: insurance brand campaign India",
@@ -281,7 +265,7 @@
   {
    "name": "Google News: fintech brand campaign India",
    "ok": true,
-   "note": "5 items"
+   "note": "1 items"
   },
   {
    "name": "Google News: mutual fund advertising India",
@@ -296,17 +280,17 @@
   {
    "name": "Google News: bank CMO India",
    "ok": true,
-   "note": "15 items"
+   "note": "10 items"
   },
   {
    "name": "Google News: AI in BFSI marketing",
    "ok": true,
-   "note": "15 items"
+   "note": "13 items"
   },
   {
    "name": "Google News: BFSI brand trust",
    "ok": true,
-   "note": "3 items"
+   "note": "4 items"
   },
   {
    "name": "Google News: ASCI financial advertising",
