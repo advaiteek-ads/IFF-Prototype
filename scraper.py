@@ -1,7 +1,7 @@
 """IFF Prototype: collects BFSI MARKETING news from RSS feeds (no keys needed)
 and writes docs/data.json. A story must be about BFSI and have a marketing angle.
 Trending = stories several sources cover, plus priority-source, marketing-strength and keyword signals."""
-import os, re, json, datetime as dt, urllib.parse
+import os, re, json, html as H, datetime as dt, urllib.parse, urllib.request
 from pathlib import Path
 import yaml, feedparser
 
@@ -10,6 +10,50 @@ NOW = dt.datetime.now(dt.timezone.utc)
 AGENT = "Mozilla/5.0 (compatible; IFFPrototype/1.0)"
 STOP = set("the a an of to in for on and or is are as at by with from how what why new this that it its be".split())
 status = []
+UA = {"User-Agent": "Mozilla/5.0 (compatible; IFFPrototype/1.0)", "Accept-Language": "en-IN,en;q=0.8"}
+
+
+def get(url, limit=300000, timeout=12):
+    return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout).read(limit)
+
+
+def domain(u):
+    return urllib.parse.urlparse(u).netloc.replace("www.", "")
+
+
+def favicon(u):
+    d = domain(u)
+    return f"https://www.google.com/s2/favicons?domain={d}&sz=128" if d and "google" not in d else ""
+
+
+def entry_image(e):
+    """Picture supplied by the feed itself (thumbnail, media, enclosure, or first <img>)."""
+    for k in ("media_thumbnail", "media_content"):
+        for m in e.get(k, []) or []:
+            if m.get("url") and (k == "media_thumbnail" or "image" in m.get("type", "image") or m.get("medium") == "image"):
+                return m["url"]
+    for l in e.get("links", []):
+        if "image" in l.get("type", "") and l.get("href"):
+            return l["href"]
+    blob = e.get("summary", "") + " ".join(c.get("value", "") for c in e.get("content", []) or [])
+    m = re.search(r'<img[^>]+src=["\']([^"\']+)', blob)
+    return m.group(1) if m and m.group(1).startswith("http") else ""
+
+
+def og_image(url):
+    """Fetch the article's social-preview picture (skipped for Google News redirect links)."""
+    if not url or "news.google" in url:
+        return ""
+    try:
+        page = get(url, 250000, 8).decode("utf-8", "ignore")
+        for pat in (r'<meta[^>]+(?:property|name)=["\'](?:og|twitter):image(?::secure_url)?["\'][^>]+content=["\']([^"\']+)',
+                    r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+(?:property|name)=["\'](?:og|twitter):image'):
+            m = re.search(pat, page, re.I)
+            if m:
+                return urllib.parse.urljoin(url, H.unescape(m.group(1)))
+    except Exception:
+        pass
+    return ""
 
 
 def has(blob, k):
@@ -40,7 +84,9 @@ def read_feed(name, url, limit=40, boost=0):
         src = name
         if "news.google" in url and e.get("source"):
             src = e["source"].get("title", name)
+        site = (e.get("source") or {}).get("href", "") or e.get("link", "")
         rows.append(dict(title=title, url=e.get("link", ""), source=src, created=created, boost=boost,
+                         image=entry_image(e), site=site,
                          text=re.sub("<[^>]+>", " ", e.get("summary", ""))[:500]))
     return rows
 
@@ -85,6 +131,11 @@ for it in sorted(items, key=lambda x: x["created"], reverse=True):
     else:
         stories.append(dict(tk=tk, items=[it]))
 
+def is_people(title):
+    t = title.lower()
+    return any(has(t, w) for w in CFG.get("people_words", []))
+
+
 SEC_THEMES = set(CFG.get("secondary_themes", []))
 out_items = []
 for s in stories:
@@ -104,11 +155,15 @@ for s in stories:
     age_h = max((NOW - lead["created"]).total_seconds() / 3600, 0)
     score = (10 * len(sources) + boost + 3 * sum(seg_hits.values()) + 3 * len(themes)
              + 6 * min(strong, 4) + 5 * priority) / (1 + age_h / 48)
-    out_items.append(dict(title=lead["title"], url=lead["url"], sources=sources[:4], source_count=len(sources),
+    img = next((i["image"] for i in sorted(s["items"], key=lambda x: -x["boost"]) if i["image"]), "")
+    out_items.append(dict(title=lead["title"], url=lead["url"], image=img, logo=favicon(lead["site"]),
+                          people=is_people(lead["title"]), sources=sources[:4], source_count=len(sources),
                           category=category, themes=themes, important=important,
                           age_hours=round(age_h), score=round(score, 1)))
 
 out_items.sort(key=lambda x: -x["score"])
+people = [i for i in out_items if i["people"]][:CFG.get("people_count", 8)]
+out_items = [i for i in out_items if not i["people"]]
 top = out_items[:CFG["top_count"]]
 used = {i["url"] for i in top}
 
@@ -120,9 +175,88 @@ for cat in list(CFG["segments"]) + ["Cross-industry"]:
 
 secondary = [i for i in out_items if i["url"] not in used and i["important"]][:CFG["secondary_count"]]
 
+# ---- YouTube (views come from the channel feed) ----
+def yt_id(ch):
+    if ch.get("channel_id"):
+        return ch["channel_id"]
+    h = ch["handle"] if ch["handle"].startswith("@") else "@" + ch["handle"]
+    page = get("https://www.youtube.com/" + h, 400000).decode("utf-8", "ignore")
+    m = re.search(r'"channelId":"(UC[\w-]{22})"', page) or re.search(r'channel_id=(UC[\w-]{22})', page)
+    return m.group(1) if m else None
+
+
+def loose_relevant(text):
+    t = text.lower()
+    return any(has(t, w) for w in CFG["bfsi_words"] + CFG["marketing_strong"])
+
+
+videos = []
+for ch in CFG.get("youtube_channels", []):
+    try:
+        cid = yt_id(ch)
+        if not cid:
+            raise ValueError("channel not found")
+        d = feedparser.parse(f"https://www.youtube.com/feeds/videos.xml?channel_id={cid}", agent=AGENT)
+        if not d.entries:
+            raise ValueError("no videos in feed")
+        n = 0
+        for e in d.entries:
+            ts = e.get("published_parsed")
+            created = dt.datetime(*ts[:6], tzinfo=dt.timezone.utc) if ts else NOW
+            age_d = (NOW - created).total_seconds() / 86400
+            text = f"{e.get('title', '')} {e.get('summary', '')}"
+            if age_d > CFG.get("video_max_age_days", 30) or not loose_relevant(text):
+                continue
+            views = int((e.get("media_statistics") or {}).get("views", 0) or 0)
+            vid = e.get("yt_videoid", "")
+            videos.append(dict(title=e.get("title", ""), url=e.get("link", ""), source=ch["name"], kind="video",
+                               image=f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg" if vid else "",
+                               views=views, age_days=round(age_d), score=views / (1 + age_d)))
+            n += 1
+        status.append(dict(name=f"YouTube: {ch['name']}", ok=True, note=f"{n} relevant videos"))
+    except Exception as ex:
+        status.append(dict(name=f"YouTube: {ch.get('name')}", ok=False, note=str(ex)[:80]))
+videos = sorted(videos, key=lambda x: -x["score"])[:CFG.get("video_count", 6)]
+
+# ---- Podcasts (found through Apple Podcasts search, episodes read from each show's feed) ----
+podcasts, seen_feeds = [], set()
+for term in CFG.get("podcast_searches", []):
+    try:
+        res = json.loads(get("https://itunes.apple.com/search?media=podcast&limit=4&country=IN&term=" + urllib.parse.quote_plus(term)))["results"]
+        ok = 0
+        for r in res:
+            fu = r.get("feedUrl")
+            if not fu or fu in seen_feeds:
+                continue
+            seen_feeds.add(fu)
+            d = feedparser.parse(fu, agent=AGENT)
+            for e in d.entries[:3]:
+                ts = e.get("published_parsed")
+                created = dt.datetime(*ts[:6], tzinfo=dt.timezone.utc) if ts else None
+                if not created or (NOW - created).days > CFG.get("podcast_max_age_days", 21):
+                    continue
+                text = f"{e.get('title', '')} {re.sub('<[^>]+>', ' ', e.get('summary', ''))[:400]}"
+                if not loose_relevant(text):
+                    continue
+                img = (e.get("image") or {}).get("href") or r.get("artworkUrl600", "")
+                podcasts.append(dict(title=e.get("title", ""), url=e.get("link") or r.get("collectionViewUrl", ""),
+                                     source=r.get("collectionName", ""), kind="podcast", image=img,
+                                     age_days=(NOW - created).days, score=-(NOW - created).total_seconds()))
+                ok += 1
+        status.append(dict(name=f"Podcasts: {term}", ok=True, note=f"{ok} recent episodes"))
+    except Exception as ex:
+        status.append(dict(name=f"Podcasts: {term}", ok=False, note=str(ex)[:80]))
+podcasts = sorted(podcasts, key=lambda x: -x["score"])[:CFG.get("podcast_count", 6)]
+
+# ---- fill missing pictures from the article's own preview image ----
+for i in top + sum(industry.values(), []) + secondary + people:
+    if not i["image"]:
+        i["image"] = og_image(i["url"])
+    i.pop("people", None)
+
 ist = NOW + dt.timedelta(hours=5, minutes=30)
 Path("docs").mkdir(exist_ok=True)
 Path("docs/data.json").write_text(json.dumps(dict(
     updated=ist.strftime("%d %b %Y, %I:%M %p IST"), top=top, industry=industry,
-    secondary=secondary, feed_status=status), indent=1, ensure_ascii=False), encoding="utf-8")
-print(f"Done: {len(out_items)} BFSI marketing stories; {sum(s['ok'] for s in status)}/{len(status)} feeds working")
+    secondary=secondary, people=people, videos=videos, podcasts=podcasts, feed_status=status), indent=1, ensure_ascii=False), encoding="utf-8")
+print(f"Done: {len(out_items)} stories, {len(people)} people moves, {len(videos)} videos, {len(podcasts)} podcast episodes; {sum(s['ok'] for s in status)}/{len(status)} feeds working")
