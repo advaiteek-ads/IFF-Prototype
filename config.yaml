@@ -56,15 +56,32 @@ themes:
   Brand & Trust: [brand, trust, reputation, familiarity, loyalty, positioning, rebrand, identity]
   Digital, Social & Influencer: [digital, social media, influencer, creator, instagram, youtube, performance marketing, content, community]
   AI & MarTech: [ai, agentic, genai, martech, automation, personalisation, analytics, chatbot]
-  Agencies, PR & People: [agency, mandate, pr, appoints, appointed, joins, cmo, chief marketing, promoted]
+  Agencies & PR: [agency, mandate, pr, pitch, creative agency, media agency]
   Advertising Rules & Ethics: [asci, misleading, guidelines, advertising standards, ccpa, disclosure, mis-selling, dark pattern]
   Research & Reports: [report, survey, study, research, insights, trends]
 
 # The "Secondary topics" section shows stories with any of these themes, or any priority word
-secondary_themes: [Advertising Rules & Ethics, Research & Reports, AI & MarTech, "Agencies, PR & People"]
-priority_words: [asci, guidelines, misleading, regulation, report, survey, study, mandate, appoints, award, rebrand, warning]
+secondary_themes: [Advertising Rules & Ethics, Research & Reports, AI & MarTech, "Agencies & PR"]
+priority_words: [asci, guidelines, misleading, regulation, report, survey, study, mandate, award, rebrand, warning]
 
 max_age_days: 7
 top_count: 5
 per_segment: 3
 secondary_count: 10
+
+# ===== NEW: People movement (its own section, matched on the headline) =====
+people_words: [appoints, appointed, joins, joined as, takes charge, takes over as, steps down, resigns, quits, exits, promoted, elevated, new cmo, new chief, moves to, moves on, named chief, named head, named as, bids adieu, onboards, hires]
+people_count: 8
+
+# ===== NEW: Podcasts and YouTube (no keys needed) =====
+# YouTube: add a channel by its @handle (or channel_id: UC...). Views are read from the feed to rank "viral".
+youtube_channels:
+  - {name: Economic Times, handle: "@EconomicTimes"}
+  - {name: CNBC-TV18, handle: "@CNBCTV18India"}
+  - {name: Zerodha, handle: "@zerodhaonline"}
+# Podcasts: each phrase is searched in Apple Podcasts, and the newest episodes are read from the shows found.
+podcast_searches: [BFSI marketing India, banking marketing podcast, fintech India podcast, insurance marketing podcast, brand marketing India podcast]
+video_max_age_days: 30
+podcast_max_age_days: 21
+video_count: 6
+podcast_count: 6
