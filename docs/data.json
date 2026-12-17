@@ -1,5 +1,5 @@
 {
- "updated": "16 Dec 2026, 06:54 PM IST",
+ "updated": "17 Dec 2026, 01:00 PM IST",
  "top": [
   {
    "title": "L&T Finance introduces new tagline to reflect AI and technology-led approach",
@@ -16,8 +16,8 @@
     "Campaigns & Creative"
    ],
    "important": true,
-   "age_hours": 7,
-   "score": 26.3
+   "age_hours": 25,
+   "score": 19.8
   },
   {
    "title": "Podcast: Campaign Goes In-house at Howden Insurance",
@@ -33,41 +33,8 @@
     "Campaigns & Creative"
    ],
    "important": false,
-   "age_hours": 4,
-   "score": 20.2
-  },
-  {
-   "title": "HDFC AMC Raises ₹169 Crore for Cancer Treatment",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPN3Y5WllMZEdIN2lCb1F0WnVyWHpjcFE0dEpUdURaTmFzMWdhYVhUOTB6R3FwaTlxV0p5dy15RzVWQTVpSWR0bGhjLTBHQ0szTXZtSm5LYUE0VVlveVduTWJOLWRESktFaFZSTWR3eWhVQnVmcUtHS2hVTlMtdnkxUzVmNnViUnA5MEZ0U0lDeXdTYm5HdFZKRV9QQnNLWG5zX1BHakN0R3dYU2txem53dDNiU2FNT19MLUNUZWw2RThXWWxzaXhFSjM4WjRWYXBDbEZHT0JOejZrbFUxaEE?oc=5",
-   "image": "",
-   "logo": "https://www.google.com/s2/favicons?domain=passionateinmarketing.com&sz=128",
-   "sources": [
-    "Passionate In Marketing"
-   ],
-   "source_count": 1,
-   "category": "Investing & Wealth",
-   "themes": [],
-   "important": false,
-   "age_hours": 3,
-   "score": 17.9
-  },
-  {
-   "title": "Financial Marketing: Adapting to Digital Trends",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZ2N1REhxNmlPRGFzdVVsMGhKcUlPNzhGTGpjeTF6V0xDMlM5NEYwNTdxcTE3ZXF0N0hHUjl0LTNGcHdzb3l6Z1lYRHFacFZhQjFURjFwaEZBMmlwd2JDM21nZnZjNzlON1JueXIyS2FGTFZ0am5nbjJtUDFqdVAxRmkyd09LTVVQcl9CeGNiTHNmbnRLdU56NTJlcldGSHZQNWtVVjFMbUdzLUZBMURQaGJBcnhkLTVDNHI4TmZuVGM4am5kN295dHV3WmowV0xuWFAxRFpB?oc=5",
-   "image": "",
-   "logo": "https://www.google.com/s2/favicons?domain=businessnewsthisweek.com&sz=128",
-   "sources": [
-    "Business News This Week"
-   ],
-   "source_count": 1,
-   "category": "Cross-industry",
-   "themes": [
-    "Digital, Social & Influencer",
-    "Research & Reports"
-   ],
-   "important": true,
-   "age_hours": 23,
-   "score": 14.8
+   "age_hours": 22,
+   "score": 15.0
   },
   {
    "title": "Generic AI Cannot Run BFSI Marketing. Zocket's Brand Operating System Can",
@@ -84,145 +51,71 @@
     "AI & MarTech"
    ],
    "important": true,
-   "age_hours": 31,
-   "score": 13.3
+   "age_hours": 49,
+   "score": 10.8
+  },
+  {
+   "title": "AMFI launches distributor campaign and personal accident cover",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQT3pEek1YSEdlN1ZnTFNkQUktSDQ4SDVYSndqaE9fNnprclVRZjZtRHJkMVhhUExPVGxiSDRyajROMFhhVFlXcjNkN2dqQTlPQXVWd0s1NUx0Ukp0WGs2LUxMTGFRVUxTakd3VjVGYjA1SkIwVUgwbjh1eHNpVXlkTnZ0WmpEZzRqRURVRnBFQjdDc0RkMzlZ?oc=5",
+   "image": "",
+   "logo": "https://www.google.com/s2/favicons?domain=bfsi.eletsonline.com&sz=128",
+   "sources": [
+    "Elets BFSI"
+   ],
+   "source_count": 1,
+   "category": "Cross-industry",
+   "themes": [
+    "Campaigns & Creative"
+   ],
+   "important": false,
+   "age_hours": 46,
+   "score": 9.7
+  },
+  {
+   "title": "Stratbeans Strengthens BFSI Workforce Training Through AI",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVzZTZk1XeV92NzNUN0xZV3N3RkJtRG1XSkozcllWWTJPR2xScW9VeHdldDRvLV9GX2lJTTNFVldqcXBhbW00Zk5CMlhmUlp0QjFvbDBrUWMtckR0ZWhjVHRoN1RqYlp0VDM0bFl6Ml9EemxTMDlMc0Q4Z21HV0ZQX01ab293TUtPMlc1VHhvUWNOQThnMlB3SE85bDNHZXMzUTFTdTdha2c?oc=5",
+   "image": "",
+   "logo": "https://www.google.com/s2/favicons?domain=passionateinmarketing.com&sz=128",
+   "sources": [
+    "Passionate In Marketing"
+   ],
+   "source_count": 1,
+   "category": "Cross-industry",
+   "themes": [
+    "AI & MarTech"
+   ],
+   "important": true,
+   "age_hours": 49,
+   "score": 9.4
   }
  ],
  "industry": {
-  "Banking": [
-   {
-    "title": "HDFC Bank Elevates Dipti Nadkarni To Deputy Vice President, To Lead Social Media & ORM",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQX1pDa1hhV3JzSC1TektaYVNUQWV1bVNDRGlOY0VwRlRXdndxV2laTmJTdzFkWmI5U0ZrcGtvaUNWODVnTkg0eDc2NWtQV2tFamVCM19MenZKNlZGRzVVZDhnSjUwWEFPVl9pNVU0clJZajY0ejlKekNUTXM5OEh6UUNCRHhsMTl4MnJuSWJJUzZSTFYyVUhlWU55aG1iNk5vcERLN3Z6UXRLeHhmakluVlZvUU82NHVGOGFGczBTeTltVlRlanNFWjJETQ?oc=5",
-    "image": "",
-    "logo": "https://www.google.com/s2/favicons?domain=bwmarketingworld.com&sz=128",
-    "sources": [
-     "BW Marketing World"
-    ],
-    "source_count": 1,
-    "category": "Banking",
-    "themes": [
-     "Digital, Social & Influencer"
-    ],
-    "important": false,
-    "age_hours": 49,
-    "score": 10.9
-   }
-  ],
-  "Insurance": [
-   {
-    "title": "Generali Central Life Insurance bets on non-metro growth with OOH push across 100+ cities",
-    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQWWJUVnZ3RktjVDFhbzR0UDN3TDFEb2ZCWTEyUW1yMi1uUmR2RUxDTEFqRFRHTG0yb1B6MkpaNUxGb1hFeko4emliZVZZUEZsOThfa0owb1hibkpLaFdfZFFKX2t4NFdjb2JDeTdHTFY1aVpPNEIxa0V6Sm13cUcteHR0a1dLR1pkcExlV18ya2tnWk52WDdiQ1kwN1o1OU93blgzU3ZkMFE5aXpqQlJ6NGFLZTlwelZwVEhOUG5XZWl4UjNPWWFjSjk0WGd5Mjk4a2luMFBiV1NOTjMyM0Z1VEtmbTF5UFJXSmM0aHBsR2VuOVM5MHd2aDN30gH6AUFVX3lxTFBZYlRWdndGS2NUMWFvNHRQM3dMMURvZkJZMTJRbXIyLW5SZHZFTENMQWpEVEdMbTJvUHoySlo1TEZvWEV6Sjh6aWJlVllQRmw5OF9rSjBvWGJuSktoV19kUUpfa3g0V2NvYkN5N0dMVjVpWk80QjFrRXpKbXdxRy14dHRrV0tHWmRwTGVXXzJra2daTnZYN2JDWTA3WjU5T3duWDNTdmQwUTlpempCUno0YUtlOXB6VnBUSE5QbldlaXhSM09ZYWNKOTRYZ3kyOThraW4wUGJXU05OMzIzRnVUS2ZtMXlQUldKYzRocGxHZW45Uzkwd3ZoM3c?oc=5",
-    "image": "",
-    "logo": "https://www.google.com/s2/favicons?domain=brandequity.economictimes.indiatimes.com&sz=128",
-    "sources": [
-     "ET BrandEquity"
-    ],
-    "source_count": 1,
-    "category": "Insurance",
-    "themes": [
-     "Campaigns & Creative",
-     "Brand & Trust"
-    ],
-    "important": false,
-    "age_hours": 58,
-    "score": 11.3
-   }
-  ],
-  "Fintech & Payments": [
-   {
-    "title": "Are finfluencers losing their grip on fintech campaigns?",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOc3hVNkRrcWVQRnlqcXZiTEs0eHlDZjdKc2RwQTBiRGxaRzJtYWlEOXAwMkNjTFhmSXpBS0wxMVYzUUI1M0c0OGpXcWNfX3VfSUxWd3hxT3dmUmhtVExscUthaFE1X2xhT3RUdmhMdi1wNFRDd0stbW85aWkyVTBySW54dGhwRllMS1Y1VTR0N0llb1BYWVUzT0x3UVBaVnlTTE01VkRVTzN5N2llV3piZi03R0prTndOcC1LdmNxSU1hYV96RWNmVmJGNURqLWhicWfSAdcBQVVfeXFMUHhraXNoQzFqcXpUZkh0QmY4aFEwaFJ6SWdkWnpEdUxUbmIzU3M0dWRZWWpSTkFUYjltNV9JT3VMRDl6VFdXakRfZEh1dEE2aXNMNGFDZ0pLWU5EQTlwUTJmZUthZjhla3M3RGtXSTY0WThGc1JubjdpbUp3aUxoYnFqY01FQUlNTzNGRERpMWJ6TTVKb0pzWG9OZVdMSFlmOS1vQXQtanpOazR6OFp5ZV83ZXlkS2xDOW1LUFV5Nzc2Tlo4OHA1UkhtNzNOWlJlSWZQaG0wUlU?oc=5",
-    "image": "",
-    "logo": "https://www.google.com/s2/favicons?domain=storyboard18.com&sz=128",
-    "sources": [
-     "Storyboard18"
-    ],
-    "source_count": 1,
-    "category": "Fintech & Payments",
-    "themes": [
-     "Campaigns & Creative"
-    ],
-    "important": false,
-    "age_hours": 59,
-    "score": 9.9
-   }
-  ],
+  "Banking": [],
+  "Insurance": [],
+  "Fintech & Payments": [],
   "Lending & NBFC": [],
-  "Investing & Wealth": [
-   {
-    "title": "AMFI Announces ‘Chalo, Naam Kamaate Hain’ Campaign and Personal Accident Cover for Mutual Fund Distributors",
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZzlsT3ZORVQ1cXhJbzQ4NVpxUUNVR2Q2dUxrOHJrYTRsbWQxc0hNczM5TTdrTl9kRW1SeWRPbnFUMGNQRTNzTHdQdzZkMVU2X3hieW1GQnZhWHdaWDZLUEpXS3dfOEhCSHFkd3pyZ0VvOVUtbVNMcFY5QWtIWjVUWURYRmc1RGdFdWZoTHUxQjA2SVJicFl3RTA2OGE3TG5QZy11M1h1aDUxVU1yRzhjNnRtLXA2UUM5U0dHNlBCd2xmVlFsSHFsYTA3dEFnS2Q2d1ViMTJQVXRkWTZiX1BBRTJ5bFB4UG_SAfQBQVVfeXFMTlZVX0pXMlZHTDg2RjZCckpxdTE3WE1uQTVpWEZWRGY0Wnp1U2JpNWVrV0FDU3U3TEVsSGFCU1RjSE4zQlJuR04zOEY1X2pQNkxVazFMaTFGRmQxekQ0UENoYkRjMjFQbExPUEdseFR3MmhRLWhyM21iQ3hfRWkwbWRLOEtKRnRBRGxuTmFvWlA2M3RPeWRoaVdGLTlIUFMtUktTUXZaVC11czdOV3ZWN29vaVp3cTc3TUJhVkpzNnFkZjBQai1UdzZoZnRpUTZxRzlGdzk5VDBnZWF4c3dvY1hPMFhVb0VDb1ZTdDVIOWhzUmktRQ?oc=5",
-    "image": "",
-    "logo": "https://www.google.com/s2/favicons?domain=english.metrovaartha.com&sz=128",
-    "sources": [
-     "Metro Vaartha"
-    ],
-    "source_count": 1,
-    "category": "Investing & Wealth",
-    "themes": [
-     "Campaigns & Creative"
-    ],
-    "important": false,
-    "age_hours": 33,
-    "score": 13.0
-   }
-  ],
-  "Cross-industry": [
-   {
-    "title": "AMFI launches distributor campaign and personal accident cover",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQT3pEek1YSEdlN1ZnTFNkQUktSDQ4SDVYSndqaE9fNnprclVRZjZtRHJkMVhhUExPVGxiSDRyajROMFhhVFlXcjNkN2dqQTlPQXVWd0s1NUx0Ukp0WGs2LUxMTGFRVUxTakd3VjVGYjA1SkIwVUgwbjh1eHNpVXlkTnZ0WmpEZzRqRURVRnBFQjdDc0RkMzlZ?oc=5",
-    "image": "",
-    "logo": "https://www.google.com/s2/favicons?domain=bfsi.eletsonline.com&sz=128",
-    "sources": [
-     "Elets BFSI"
-    ],
-    "source_count": 1,
-    "category": "Cross-industry",
-    "themes": [
-     "Campaigns & Creative"
-    ],
-    "important": false,
-    "age_hours": 28,
-    "score": 12.1
-   },
-   {
-    "title": "Stratbeans Strengthens BFSI Workforce Training Through AI",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVzZTZk1XeV92NzNUN0xZV3N3RkJtRG1XSkozcllWWTJPR2xScW9VeHdldDRvLV9GX2lJTTNFVldqcXBhbW00Zk5CMlhmUlp0QjFvbDBrUWMtckR0ZWhjVHRoN1RqYlp0VDM0bFl6Ml9EemxTMDlMc0Q4Z21HV0ZQX01ab293TUtPMlc1VHhvUWNOQThnMlB3SE85bDNHZXMzUTFTdTdha2c?oc=5",
-    "image": "",
-    "logo": "https://www.google.com/s2/favicons?domain=passionateinmarketing.com&sz=128",
-    "sources": [
-     "Passionate In Marketing"
-    ],
-    "source_count": 1,
-    "category": "Cross-industry",
-    "themes": [
-     "AI & MarTech"
-    ],
-    "important": true,
-    "age_hours": 30,
-    "score": 11.6
-   }
-  ]
+  "Investing & Wealth": [],
+  "Cross-industry": []
  },
  "secondary": [],
  "people": [
   {
-   "title": "Muthoot Fincorp appoints Harshad Jain as Chief Marketing Officer",
-   "url": "https://www.socialsamosa.com/industry-updates/muthoot-fincorp-harshad-jain-chief-marketing-officer-12908859",
-   "image": "https://img-cdn.publive.online/fit-in/1280x960/socialsamosa/media/media_files/2026/12/14/gbhyj-2026-12-14-18-55-28.png",
+   "title": "Latent View Analytics appoints Santosh Singh as Chief Marketing Officer",
+   "url": "https://www.socialsamosa.com/industry-updates/latent-view-analytics-santosh-singh-chief-marketing-officer-12917290",
+   "image": "https://img-cdn.publive.online/fit-in/1280x960/socialsamosa/media/media_files/2026/12/17/2-30-2026-12-17-11-06-28.jpg",
    "logo": "https://www.google.com/s2/favicons?domain=socialsamosa.com&sz=128",
    "sources": [
     "Social Samosa"
    ],
    "source_count": 1,
-   "category": "Banking",
+   "category": "Cross-industry",
    "themes": [
     "Brand & Trust",
-    "Research & Reports"
+    "AI & MarTech"
    ],
    "important": true,
-   "age_hours": 48,
-   "score": 25.0
+   "age_hours": 2,
+   "score": 40.4
   },
   {
    "title": "Prateek Grover Joins F5 as Head of Marketing for India and SAARC",
@@ -236,20 +129,38 @@
    "category": "Cross-industry",
    "themes": [],
    "important": false,
-   "age_hours": 20,
-   "score": 14.1
+   "age_hours": 38,
+   "score": 11.1
   }
  ],
  "videos": [],
  "podcasts": [
+  {
+   "title": "1125. Insights: The stories that shaped fintech in 2026",
+   "url": "https://podcasts.apple.com/in/podcast/fintech-insider-podcast-by-11-fs/id1134439359?uo=4",
+   "source": "Fintech Insider Podcast by 11:FS",
+   "kind": "podcast",
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/1381c8ce-f969-11f1-b26d-af9d69032276/image/f3c6128170c4612944ab4422bcce0421.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "age_days": 0,
+   "score": -1810.809741
+  },
+  {
+   "title": "Why the Space Economy Can't Scale Without Financial Infrastructure | Tej Paul Bhatia, Nebex",
+   "url": "https://ba15e0dc-d70b-4727-8ff5-21aa20538ae1.libsyn.com/why-the-space-economy-cant-scale-without-financial-infrastructure-tej-paul-bhatia-nebex",
+   "source": "Lifeselfmastery's podcast I Startups I Venture Capital",
+   "kind": "podcast",
+   "image": "https://static.libsyn.com/p/assets/2/c/8/2/2c82709a93266e12e55e3c100dce7605/_Sovereign_Deals.png",
+   "age_days": 0,
+   "score": -17050.809741
+  },
   {
    "title": "1124. News: Wise expands in Canada, HSBC prioritises cybersecurity, and Lightyear brings AI agents to investing",
    "url": "https://podcasts.apple.com/in/podcast/fintech-insider-podcast-by-11-fs/id1134439359?uo=4",
    "source": "Fintech Insider Podcast by 11:FS",
    "kind": "podcast",
    "image": "https://megaphone-images.spotifycdn.com/podcasts/d1088888-f57c-11f1-ae9e-4b3b928bd49e/image/d4b7c6958f9cb721a6a01c9062714983.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "age_days": 2,
-   "score": -195886.268238
+   "age_days": 3,
+   "score": -261010.809741
   },
   {
    "title": "What Warren Buffett Understood About Compounding With Kalpen Parekh | Paisa Vaisa",
@@ -257,8 +168,8 @@
    "source": "Paisa Vaisa with Anupam Gupta",
    "kind": "podcast",
    "image": "https://www.omnycontent.com/d/clips/e0dce4b3-2eb8-48cb-822c-af1d00e03e20/b3d9fccc-662e-4aa7-a14a-af4e0097d44b/3a6f5a3e-5a58-4b47-80bb-b518010b8826/image.jpg?t=1796624216&size=Large",
-   "age_days": 2,
-   "score": -219286.268238
+   "age_days": 3,
+   "score": -284410.809741
   },
   {
    "title": "An Examination of Medicare Commissions and Consumer Access - Voice of the Coalition",
@@ -266,8 +177,8 @@
    "source": "Best Practices in Insurance Marketing",
    "kind": "podcast",
    "image": "https://content.fameapp.so/uploads/75qznl6q/fff0b4c0-f47e-11f1-8a9a-49518f08bd90/fff0b5e0-f47e-11f1-bf76-95553f261706.png",
-   "age_days": 4,
-   "score": -429886.268238
+   "age_days": 5,
+   "score": -495010.809741
   },
   {
    "title": "1123. Insights: From plumbing to growth engine - is the payments industry up for the challenge?",
@@ -275,26 +186,8 @@
    "source": "Fintech Insider Podcast by 11:FS",
    "kind": "podcast",
    "image": "https://megaphone-images.spotifycdn.com/podcasts/3fd997da-f3e2-11f1-9e30-6f298d77b65b/image/05841e6c1f64bb228eec44dda0e4cd5b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "age_days": 6,
-   "score": -541486.268238
-  },
-  {
-   "title": "1122. News: Revolut reveals a €400k banking blind spot, ClearScore brings credit broking to AI, and Ziina raises $52m",
-   "url": "https://podcasts.apple.com/in/podcast/fintech-insider-podcast-by-11-fs/id1134439359?uo=4",
-   "source": "Fintech Insider Podcast by 11:FS",
-   "kind": "podcast",
-   "image": "https://megaphone-images.spotifycdn.com/podcasts/0d05234c-eff5-11f1-87af-5b1ee8a985f9/image/d386eeab31583ea5c5a5c98226a76b3c.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "age_days": 9,
-   "score": -800686.268238
-  },
-  {
-   "title": "Why a Great Business Can Become Its Own Biggest Threat | Paisa Vaisa",
-   "url": "https://omny.fm/shows/paisa-vaisa-with-anupam-gupta/why-a-great-business-can-become-its-own-biggest-threat-paisa-vaisa",
-   "source": "Paisa Vaisa with Anupam Gupta",
-   "kind": "podcast",
-   "image": "https://www.omnycontent.com/d/clips/e0dce4b3-2eb8-48cb-822c-af1d00e03e20/b3d9fccc-662e-4aa7-a14a-af4e0097d44b/fc5c1e53-77c5-4929-b856-b51101650f13/image.jpg?t=1795989114&size=Large",
-   "age_days": 9,
-   "score": -824086.268238
+   "age_days": 7,
+   "score": -606610.809741
   }
  ],
  "feed_status": [
@@ -330,8 +223,8 @@
   },
   {
    "name": "Elets BFSI",
-   "ok": true,
-   "note": "10 items"
+   "ok": false,
+   "note": "no entries (blocked or wrong link)"
   },
   {
    "name": "ET BFSI: marketing",
@@ -366,7 +259,7 @@
   {
    "name": "Google News: BFSI marketing India",
    "ok": true,
-   "note": "12 items"
+   "note": "10 items"
   },
   {
    "name": "Google News: bank advertising campaign India",
@@ -381,7 +274,7 @@
   {
    "name": "Google News: fintech brand campaign India",
    "ok": true,
-   "note": "6 items"
+   "note": "4 items"
   },
   {
    "name": "Google News: mutual fund advertising India",
@@ -410,8 +303,8 @@
   },
   {
    "name": "Google News: ASCI financial advertising",
-   "ok": false,
-   "note": "no entries (blocked or wrong link)"
+   "ok": true,
+   "note": "3 items"
   },
   {
    "name": "YouTube: Economic Times",
@@ -431,7 +324,7 @@
   {
    "name": "Podcasts: BFSI marketing India",
    "ok": true,
-   "note": "2 recent episodes"
+   "note": "3 recent episodes"
   },
   {
    "name": "Podcasts: banking marketing podcast",
