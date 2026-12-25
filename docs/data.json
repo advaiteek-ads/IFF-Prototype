@@ -1,5 +1,5 @@
 {
- "updated": "24 Dec 2026, 01:08 PM IST",
+ "updated": "25 Dec 2026, 01:21 PM IST",
  "top": [
   {
    "title": "Bhavya Taneja on why housing finance marketing can no longer rely on leads, reach and traditional funnels",
@@ -16,8 +16,8 @@
     "Research & Reports"
    ],
    "important": true,
-   "age_hours": 5,
-   "score": 32.5
+   "age_hours": 29,
+   "score": 22.3
   },
   {
    "title": "Beyond celebrity endorsements: How SRK's KING is becoming a brand affair",
@@ -33,39 +33,44 @@
     "Brand & Trust"
    ],
    "important": false,
-   "age_hours": 5,
-   "score": 32.5
+   "age_hours": 29,
+   "score": 22.3
   },
   {
-   "title": "&#039;Financial independence gives women the freedom to say no&#039;: Manushi Chhillar",
-   "url": "https://bfsi.economictimes.indiatimes.com/articles/financial-independence-gives-women-the-freedom-to-say-no-manushi-chhillar/137005551",
-   "image": "https://etimg.etb2bimg.com/thumb/img-size-59064/137005551.cms",
-   "logo": "https://www.google.com/s2/favicons?domain=bfsi.economictimes.indiatimes.com&sz=128",
+   "title": "PepsiCo India unveils first corporate campaign, plans Rs 5,700 crore investment by 2030",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPN2lCSkJfMzcxRkQtVS1jR3E2MUhvbk16SlNSdHNVbHpxalYxdGFHLTcteGtrdjktU0cwZ21YdnROdXZTZENfMUJRenZpRnhoLTQ1dWc4cnNCX2Y4dUJpMlVaNjhsRzJzMlhFazI5N2d1OUZma3RtSGxySkZJcHg1OTJlcElPaTBOSFo1dDdKNlUxOEk2QUVId05Md2V3SXgweF9kYmNRSjdZMjgw0gGyAUFVX3lxTE5RdFpqVV9sLS04MlY5Z18tT2V2WFBTR1BDRWhoeDBZYjFXNVdtcUVWUmFXTzg5THJOU1NrYkdJY3laZlBiZXQyZ05mbVlNUW9qM3hMY3BpVzFUTFZ0TEdEU3pSbHNnRnpKSXhhR0JZOXliczAyblpzWDEtdEJtY2pnQWw4RTVDbWFzSWlwMVczYTFGSGFxaUtNV1A3S3plcDlvaWw2X3RMTEcxYklUMkJ5VXc?oc=5",
+   "image": "",
+   "logo": "https://www.google.com/s2/favicons?domain=storyboard18.com&sz=128",
    "sources": [
-    "ET BFSI Latest",
-    "ET BFSI Recent"
-   ],
-   "source_count": 2,
-   "category": "Investing & Wealth",
-   "themes": [],
-   "important": false,
-   "age_hours": 1,
-   "score": 32.2
-  },
-  {
-   "title": "PB Fintech Approves GIFT City MGA Unit and ₹25 Cr Infusion",
-   "url": "https://bfsi.eletsonline.com/pb-fintech-gift-city-mga-unit/",
-   "image": "https://bfsi.eletsonline.com/wp-content/uploads/2026/12/pb-fintech-gift-city-mga.jpg",
-   "logo": "https://www.google.com/s2/favicons?domain=bfsi.eletsonline.com&sz=128",
-   "sources": [
-    "Elets BFSI"
+    "Storyboard18"
    ],
    "source_count": 1,
-   "category": "Insurance",
-   "themes": [],
+   "category": "Investing & Wealth",
+   "themes": [
+    "Campaigns & Creative"
+   ],
    "important": false,
-   "age_hours": 1,
-   "score": 25.5
+   "age_hours": 3,
+   "score": 20.5
+  },
+  {
+   "title": "Zuno General Insurance partners with Shah Rukh Khan's ‘KING’ for safe driving campaign",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcEhoekZydHhyUWRpWjZPdk5yT2pqOEVsYk80QkxGQUpXTVhzUWdsTmVmT3BwN0wxZTB6NUVxLV9UUWRfM0FqNFctbUI3RlVBN1ZyTER5OG9DbDB3cGdJQldNSlJrUXY0XzhITzhvSVNOS0pKMVE0anBDQkpHMF9Oa3UtTnpuRVhtWC02SDVURWw2UWJSRVNSMXZwd2hKeFJlOE5pS3ZwdllUejJJcklMY1l1RDk1R3JVMmJoWXhlSnRYTWQwdkJsUEVydlNyel9IUUdESTFn?oc=5",
+   "image": "",
+   "logo": "https://www.google.com/s2/favicons?domain=impactonnet.com&sz=128",
+   "sources": [
+    "IMPACT Magazine",
+    "MediaBrief",
+    "MediaNews4U"
+   ],
+   "source_count": 3,
+   "category": "Insurance",
+   "themes": [
+    "Campaigns & Creative"
+   ],
+   "important": false,
+   "age_hours": 72,
+   "score": 19.9
   },
   {
    "title": "Cloutflow to open Mumbai office in January 2027 with ₹15 crore investment",
@@ -82,8 +87,8 @@
     "Brand & Trust"
    ],
    "important": true,
-   "age_hours": 44,
-   "score": 22.8
+   "age_hours": 69,
+   "score": 18.1
   }
  ],
  "industry": {
@@ -102,46 +107,11 @@
      "Campaigns & Creative"
     ],
     "important": false,
-    "age_hours": 39,
-    "score": 16.6
+    "age_hours": 63,
+    "score": 13.0
    }
   ],
   "Insurance": [
-   {
-    "title": "Zuno General Insurance partners with Shah Rukh Khan's ‘KING’ for safe driving campaign",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcEhoekZydHhyUWRpWjZPdk5yT2pqOEVsYk80QkxGQUpXTVhzUWdsTmVmT3BwN0wxZTB6NUVxLV9UUWRfM0FqNFctbUI3RlVBN1ZyTER5OG9DbDB3cGdJQldNSlJrUXY0XzhITzhvSVNOS0pKMVE0anBDQkpHMF9Oa3UtTnpuRVhtWC02SDVURWw2UWJSRVNSMXZwd2hKeFJlOE5pS3ZwdllUejJJcklMY1l1RDk1R3JVMmJoWXhlSnRYTWQwdkJsUEVydlNyel9IUUdESTFn?oc=5",
-    "image": "",
-    "logo": "https://www.google.com/s2/favicons?domain=impactonnet.com&sz=128",
-    "sources": [
-     "IMPACT Magazine",
-     "MediaBrief"
-    ],
-    "source_count": 2,
-    "category": "Insurance",
-    "themes": [
-     "Campaigns & Creative"
-    ],
-    "important": false,
-    "age_hours": 48,
-    "score": 20.0
-   },
-   {
-    "title": "Bima Sugam may disrupt insurance distribution, but Policybazaar retains pricing edge",
-    "url": "https://bfsi.economictimes.indiatimes.com/articles/bima-sugam-may-disrupt-insurance-distribution-but-policybazaar-retains-pricing-edge/136967474",
-    "image": "https://etimg.etb2bimg.com/thumb/img-size-353932/136967474.cms",
-    "logo": "https://www.google.com/s2/favicons?domain=bfsi.economictimes.indiatimes.com&sz=128",
-    "sources": [
-     "ET BFSI Top Stories"
-    ],
-    "source_count": 1,
-    "category": "Insurance",
-    "themes": [
-     "Brand & Trust"
-    ],
-    "important": false,
-    "age_hours": 29,
-    "score": 18.1
-   },
    {
     "title": "Building Brands That Earn Trust In India's Insurance Market",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdlRmQ21lZktHb1lVTDFSaEkxN0p4blZ6cUlCWml5eUFmVXZSSzlRS09VRDVtWk5sWFJMZjhEQUlCTC1wNmhnQy1TaERqbWJ0ejdSenFfRjZTeDYtR1Nrem5WNk5ydVZoOERIcC16QTRKVEU3bnRvcjNHM3B0bDJDcVZMWExvT3VoQ3M5M0FqTkRGZlBhMk1OczRiYl9tSy1WNExpSEhRNjZXLU0?oc=5",
@@ -156,8 +126,8 @@
      "Brand & Trust"
     ],
     "important": false,
-    "age_hours": 27,
-    "score": 14.0
+    "age_hours": 52,
+    "score": 10.6
    }
   ],
   "Fintech & Payments": [
@@ -173,60 +143,12 @@
     "category": "Fintech & Payments",
     "themes": [],
     "important": false,
-    "age_hours": 24,
-    "score": 18.1
-   },
-   {
-    "title": "How Fintech and Broker Apps Can Advertise on Telegram in India",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTHZYUzdZc2tNMXJjSFNGd1NYM2xyUUM1NEYzSTF2ajcycmxnQXZHRGhkQWs2YW14SFl5SnVLYkxBQzk3Y1FkdFViV1JJYWFuMTRCYnctYzB6Y3VLZ3VBOXl4ZXc2eXVSVW9ueC1qd2tqNlprR0FaZXZiN0lyV0dqV01DTHJtQjdpYmlzUFh1RUpIbnc3VGpkSm10bDBVRjI5S1E?oc=5",
-    "image": "",
-    "logo": "https://www.google.com/s2/favicons?domain=tradebrains.in&sz=128",
-    "sources": [
-     "Trade Brains"
-    ],
-    "source_count": 1,
-    "category": "Fintech & Payments",
-    "themes": [],
-    "important": false,
     "age_hours": 48,
-    "score": 11.0
-   },
-   {
-    "title": "TreasurySpring names James Wheaton Global Head of Marketing",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRGhWOHhLWkNLTDMxV1dvNW5WZEhZS0YyNzU0Sl9LX0o5MkJpaFpOdkE1SGM0ZldTWFpUTHhHU2JwTjNoTW91TzUwb2N1Zlp3dUphQW9HS2x5YzdtblJ4OHRRM0FsSmZoNVpJMVdHUDJKWEMzc0Y2SC1kV1Jka05EQWRYZGxDUFRLNm52ZkZLMUlmNkhXMHZ6ZEN2Y0Q1eUVqLTVIbg?oc=5",
-    "image": "",
-    "logo": "https://www.google.com/s2/favicons?domain=thefintechtimes.com&sz=128",
-    "sources": [
-     "The Fintech Times"
-    ],
-    "source_count": 1,
-    "category": "Fintech & Payments",
-    "themes": [],
-    "important": false,
-    "age_hours": 65,
-    "score": 8.1
+    "score": 13.5
    }
   ],
   "Lending & NBFC": [],
   "Investing & Wealth": [
-   {
-    "title": "Influencer marketing agencies see business growth accelerate in 2026",
-    "url": "https://www.socialsamosa.com/experts-speak/influencer-marketing-agencies-business-growth-accelerate-2026-12933611",
-    "image": "https://img-cdn.publive.online/fit-in/1280x960/socialsamosa/media/media_files/2026/12/21/influencer-marketing-2026-2026-12-21-18-04-11.jpg",
-    "logo": "https://www.google.com/s2/favicons?domain=socialsamosa.com&sz=128",
-    "sources": [
-     "Social Samosa"
-    ],
-    "source_count": 1,
-    "category": "Investing & Wealth",
-    "themes": [
-     "Digital, Social & Influencer",
-     "Campaigns & Creative"
-    ],
-    "important": false,
-    "age_hours": 51,
-    "score": 21.9
-   },
    {
     "title": "Celebrity endorsements in financial ads to require prior approval under Sebi's common code",
     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxON2J3anZmdkhxblBpbno3YXhCUmRkS01JUVc3Z1NwSjBCclllcG05SXc0WHNMZWsydGNLR1BRNFhNLXkyLU1JV1JLVlhfeHI1ajAyQ1FveUVCT0dYbXNRTFZPMS1GMjhiZ2Y4cnRKazlJOXMxTzNpaGFhVG9VRjBVQ2JvTGxsdGxScjhMdE02VkZsX3ExNkMtZHhwU1NDMGM1bGoxZGJxWmFCZTVhZEx4ZjJxNEdKbUxDNjZDUE0yT051S1BYODl2VVg5aWp5enlBbi15SWNxTnotc3hvdGpmdVlid1rSAeoBQVVfeXFMUDZBMWVjWnU2N3N6eGJOM0ZyVkw3N2pJTTRwczFRck8xU2JzYWJyM0pPUlFpbWdZOUdjRktlRFdQMFZ6RnF2MWlCdGZTWkdMX2RTVVhzcHY1RkRVbWdKTUVPUEloS2RoN29IZHRrY2NpcEdvckpnQU1WYmw4RkpKZXc0MHVwME1wUlMwMG9PVWhUbUYyRk9laDBrNXRLM2JYX1hiTEJ3Q0J2ekdpWTk2bzVIQ0ptdzBXMlZSZ0tXYlBxMFQxcTFkRm5JVk5DblYtODR1UUFIVGo3UWpzbVJFRENGVHh6cHhTSVVR?oc=5",
@@ -234,15 +156,14 @@
     "logo": "https://www.google.com/s2/favicons?domain=bfsi.economictimes.indiatimes.com&sz=128",
     "sources": [
      "Legal 500",
-     "Moneylife",
      "bfsi.economictimes.indiatimes.com"
     ],
-    "source_count": 3,
+    "source_count": 2,
     "category": "Investing & Wealth",
     "themes": [],
     "important": false,
-    "age_hours": 137,
-    "score": 13.7
+    "age_hours": 162,
+    "score": 9.8
    },
    {
     "title": "Dom Joly stars in new national wealth management ad campaign",
@@ -258,8 +179,8 @@
      "Campaigns & Creative"
     ],
     "important": false,
-    "age_hours": 38,
-    "score": 12.3
+    "age_hours": 62,
+    "score": 9.6
    }
   ],
   "Cross-industry": [
@@ -277,40 +198,8 @@
      "Agencies & PR"
     ],
     "important": true,
-    "age_hours": 46,
-    "score": 16.9
-   },
-   {
-    "title": "Financial+inclusion+saturation+campaign | Tag | bfsi",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaTdtMXRSWDNxb1d1bi1hYXQtY004YnNiVXNiLVNxd1RKeG5EbzFLWm40eUxqakNaV1QwNkZVaC13dG94SFFfWVBYRkZTaEliSzBIN3NnSkpMcnY5U3lBRTRnSXV6OU1ObFBmSTJEbnQ3ODdCeV9NX1M0eElVZkUtLVdiTzkyaWl1SXFXZHh3?oc=5",
-    "image": "",
-    "logo": "https://www.google.com/s2/favicons?domain=bfsi.economictimes.indiatimes.com&sz=128",
-    "sources": [
-     "bfsi.economictimes.indiatimes.com"
-    ],
-    "source_count": 1,
-    "category": "Cross-industry",
-    "themes": [
-     "Campaigns & Creative"
-    ],
-    "important": false,
-    "age_hours": 38,
-    "score": 15.1
-   },
-   {
-    "title": "Stable Money FY26 Gross Revenue Surges 23x to ₹2,439 Crore",
-    "url": "https://bfsi.eletsonline.com/stable-money-fy26-revenue-loss/",
-    "image": "https://bfsi.eletsonline.com/wp-content/uploads/2026/12/stable-money-fy26-revenue.jpg",
-    "logo": "https://www.google.com/s2/favicons?domain=bfsi.eletsonline.com&sz=128",
-    "sources": [
-     "Elets BFSI"
-    ],
-    "source_count": 1,
-    "category": "Cross-industry",
-    "themes": [],
-    "important": false,
-    "age_hours": 19,
-    "score": 14.4
+    "age_hours": 70,
+    "score": 13.4
    }
   ]
  },
@@ -331,8 +220,8 @@
     "Research & Reports"
    ],
    "important": true,
-   "age_hours": 42,
-   "score": 20.2
+   "age_hours": 66,
+   "score": 15.9
   },
   {
    "title": "Hashtag Orange appoints Manuj Tuteja as Director of Influencer Marketing",
@@ -349,8 +238,8 @@
     "Digital, Social & Influencer"
    ],
    "important": true,
-   "age_hours": 48,
-   "score": 19.5
+   "age_hours": 72,
+   "score": 15.6
   }
  ],
  "videos": [],
@@ -361,8 +250,8 @@
    "source": "Lifeselfmastery's podcast I Startups I Venture Capital",
    "kind": "podcast",
    "image": "https://static.libsyn.com/p/assets/e/c/5/4/ec54f6b6321af261e55e3c100dce7605/Launching_a_Whiskey_Brand.png",
-   "age_days": 0,
-   "score": -14662.604048
+   "age_days": 1,
+   "score": -101824.050996
   },
   {
    "title": "1126. News: Monzo hits $9.4bn valuation, ClearBank makes its US move, and Nubank opens its doors to AI agents",
@@ -370,8 +259,8 @@
    "source": "Fintech Insider Podcast by 11:FS",
    "kind": "podcast",
    "image": "https://megaphone-images.spotifycdn.com/podcasts/c65df51a-face-11f1-b133-df041c03bb99/image/c47aa965734e9f3aa9456313eea9bb12.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "age_days": 3,
-   "score": -261502.604048
+   "age_days": 4,
+   "score": -348664.050996
   },
   {
    "title": "How to Build Wealth with Mutual Funds: SIPs, Investing Mistakes and More",
@@ -379,8 +268,8 @@
    "source": "Paisa Vaisa with Anupam Gupta",
    "kind": "podcast",
    "image": "https://www.omnycontent.com/d/clips/e0dce4b3-2eb8-48cb-822c-af1d00e03e20/b3d9fccc-662e-4aa7-a14a-af4e0097d44b/8794787a-579f-41c7-ac32-b51f0146277f/image.jpg?t=1797191810&size=Large",
-   "age_days": 3,
-   "score": -284902.604048
+   "age_days": 4,
+   "score": -372064.050996
   },
   {
    "title": "A White-Collar Job Apocalypse Is Coming... The Firing Starts Next Year",
@@ -388,8 +277,8 @@
    "source": "The Peter Schiff Show Podcast",
    "kind": "podcast",
    "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/5b/6a/13/5b6a1314-3e95-57e2-0889-fb4f40ef4b83/mza_1508798140839469883.jpg/600x600bb.jpg",
-   "age_days": 3,
-   "score": -342970.604048
+   "age_days": 4,
+   "score": -430132.050996
   },
   {
    "title": "5 Keys to Compliant Social Media Marketing for Medicare Distribution",
@@ -397,8 +286,8 @@
    "source": "Best Practices in Insurance Marketing",
    "kind": "podcast",
    "image": "https://content.fameapp.so/uploads/75qznl6q/91b0e360-fac0-11f1-a1cb-8722180845a3/91b0e570-fac0-11f1-a9ac-2731f750d843.png",
-   "age_days": 5,
-   "score": -495502.604048
+   "age_days": 6,
+   "score": -582664.050996
   },
   {
    "title": "President Lagarde presents the latest monetary policy decisions – 17 December 2026",
@@ -406,8 +295,8 @@
    "source": "Euro Matters – the European Central Bank Podcast",
    "kind": "podcast",
    "image": "https://i1.sndcdn.com/artworks-IvrwsLPz24dsJqZT-4U7LQw-t3000x3000.jpg",
-   "age_days": 6,
-   "score": -578881.604048
+   "age_days": 7,
+   "score": -666043.050996
   }
  ],
  "feed_status": [
@@ -443,8 +332,8 @@
   },
   {
    "name": "Elets BFSI",
-   "ok": true,
-   "note": "10 items"
+   "ok": false,
+   "note": "no entries (blocked or wrong link)"
   },
   {
    "name": "ET BFSI: marketing",
@@ -453,8 +342,8 @@
   },
   {
    "name": "Impact: BFSI",
-   "ok": true,
-   "note": "1 items"
+   "ok": false,
+   "note": "no entries (blocked or wrong link)"
   },
   {
    "name": "Impact: banks and insurers",
@@ -464,7 +353,7 @@
   {
    "name": "exchange4media: BFSI",
    "ok": true,
-   "note": "14 items"
+   "note": "13 items"
   },
   {
    "name": "exchange4media: banks and insurers",
@@ -473,13 +362,13 @@
   },
   {
    "name": "Social Samosa: BFSI",
-   "ok": false,
-   "note": "no entries (blocked or wrong link)"
+   "ok": true,
+   "note": "1 items"
   },
   {
    "name": "Google News: BFSI marketing India",
    "ok": true,
-   "note": "15 items"
+   "note": "12 items"
   },
   {
    "name": "Google News: bank advertising campaign India",
@@ -494,7 +383,7 @@
   {
    "name": "Google News: fintech brand campaign India",
    "ok": true,
-   "note": "13 items"
+   "note": "9 items"
   },
   {
    "name": "Google News: mutual fund advertising India",
@@ -504,7 +393,7 @@
   {
    "name": "Google News: BFSI influencer marketing",
    "ok": true,
-   "note": "3 items"
+   "note": "4 items"
   },
   {
    "name": "Google News: bank CMO India",
@@ -514,7 +403,7 @@
   {
    "name": "Google News: AI in BFSI marketing",
    "ok": true,
-   "note": "15 items"
+   "note": "12 items"
   },
   {
    "name": "Google News: BFSI brand trust",
@@ -523,8 +412,8 @@
   },
   {
    "name": "Google News: ASCI financial advertising",
-   "ok": false,
-   "note": "no entries (blocked or wrong link)"
+   "ok": true,
+   "note": "1 items"
   },
   {
    "name": "YouTube: Economic Times",
