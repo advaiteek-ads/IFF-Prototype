@@ -1,5 +1,5 @@
 {
- "updated": "01 Jan 2027, 02:11 PM IST",
+ "updated": "02 Jan 2027, 01:29 PM IST",
  "top": [
   {
    "title": "Primex Media Services launches AI-enabled platform for PR agencies and publishers",
@@ -16,25 +16,8 @@
     "AI & MarTech"
    ],
    "important": true,
-   "age_hours": 26,
-   "score": 21.5
-  },
-  {
-   "title": "Coca-Cola India raises ad spend to Rs 1,343.28 crore amid 14.73% fall in FY26 net profit",
-   "url": "https://www.socialsamosa.com/report/coca-cola-india-raises-ad-spend-rs-1343-crore-14-73-fall-fy26-net-profit-12961056",
-   "image": "https://img-cdn.publive.online/fit-in/1280x960/socialsamosa/media/media_files/2026/12/29/fi-2026-12-29-18-18-01.png",
-   "logo": "https://www.google.com/s2/favicons?domain=socialsamosa.com&sz=128",
-   "sources": [
-    "Social Samosa"
-   ],
-   "source_count": 1,
-   "category": "Cross-industry",
-   "themes": [
-    "Research & Reports"
-   ],
-   "important": true,
-   "age_hours": 51,
-   "score": 18.4
+   "age_hours": 49,
+   "score": 16.3
   },
   {
    "title": "The math of marketing: Can CMOs prove what marketing cannot measure?",
@@ -51,8 +34,25 @@
     "Research & Reports"
    ],
    "important": true,
-   "age_hours": 78,
-   "score": 17.9
+   "age_hours": 101,
+   "score": 15.1
+  },
+  {
+   "title": "Coca-Cola India raises ad spend to Rs 1,343.28 crore amid 14.73% fall in FY26 net profit",
+   "url": "https://www.socialsamosa.com/report/coca-cola-india-raises-ad-spend-rs-1343-crore-14-73-fall-fy26-net-profit-12961056",
+   "image": "https://img-cdn.publive.online/fit-in/1280x960/socialsamosa/media/media_files/2026/12/29/fi-2026-12-29-18-18-01.png",
+   "logo": "https://www.google.com/s2/favicons?domain=socialsamosa.com&sz=128",
+   "sources": [
+    "Social Samosa"
+   ],
+   "source_count": 1,
+   "category": "Cross-industry",
+   "themes": [
+    "Research & Reports"
+   ],
+   "important": true,
+   "age_hours": 74,
+   "score": 14.9
   },
   {
    "title": "RBI’s financial-product advertising rules take effect",
@@ -66,8 +66,8 @@
    "category": "Banking",
    "themes": [],
    "important": false,
-   "age_hours": 3,
-   "score": 17.8
+   "age_hours": 26,
+   "score": 12.3
   },
   {
    "title": "Social Throwback 2026: X expands AI advertising, algorithms, creator payouts and more",
@@ -84,29 +84,13 @@
     "AI & MarTech"
    ],
    "important": true,
-   "age_hours": 92,
-   "score": 10.3
+   "age_hours": 116,
+   "score": 8.8
   }
  ],
  "industry": {
   "Banking": [],
-  "Insurance": [
-   {
-    "title": "IPO-bound Acko to redirect more marketing spend to health & term insurance",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeWZaWGN0Z29nTkY3OTRnSU02X1BocV9ueUpRTzVVMzVDNGhZeVlPUXd1ZExkRmtncDVpdHFYaWVlUVBkY2puUmZZUWhGRS1md2JGNzdyOFZwZUg1b3VnZDB1bUVkQ0drUngyTUo3N0JZRXZGYW9nMXBoRkRYOC05TXA5VTlwUC1JNERjUGNLUDhZdDBpdDMxUDhuN04zWUNETzZBQmIySm9wcXZWblFvaHRXcGdKNGxnOEFleGpXQUtFOWdydFZhV0lB?oc=5",
-    "image": "",
-    "logo": "https://www.google.com/s2/favicons?domain=exchange4media.com&sz=128",
-    "sources": [
-     "Exchange4Media"
-    ],
-    "source_count": 1,
-    "category": "Insurance",
-    "themes": [],
-    "important": false,
-    "age_hours": 95,
-    "score": 9.0
-   }
-  ],
+  "Insurance": [],
   "Fintech & Payments": [],
   "Lending & NBFC": [],
   "Investing & Wealth": [],
@@ -128,8 +112,8 @@
     "Digital, Social & Influencer"
    ],
    "important": false,
-   "age_hours": 24,
-   "score": 23.9
+   "age_hours": 48,
+   "score": 18.1
   },
   {
    "title": "Hitesh Chaudhari Joins IndusInd Bank As VP – Marketing, Consumer & Market Insights",
@@ -145,8 +129,8 @@
     "Research & Reports"
    ],
    "important": true,
-   "age_hours": 50,
-   "score": 14.7
+   "age_hours": 73,
+   "score": 11.9
   }
  ],
  "videos": [],
@@ -157,8 +141,8 @@
    "source": "BMM Explains",
    "kind": "podcast",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47216956/47216956-1798478913729-715852c4a64be8.jpg",
-   "age_days": 3,
-   "score": -313929.731491
+   "age_days": 4,
+   "score": -397856.881474
   },
   {
    "title": "How the Pros Research Stocks With Emkay Global’s Krishna Kumar Karwa | Paisa Vaisa",
@@ -166,8 +150,8 @@
    "source": "Paisa Vaisa with Anupam Gupta",
    "kind": "podcast",
    "image": "https://www.omnycontent.com/d/clips/e0dce4b3-2eb8-48cb-822c-af1d00e03e20/b3d9fccc-662e-4aa7-a14a-af4e0097d44b/e9b4ca42-3e5d-4bee-9166-b52600c93727/image.jpg?t=1797769296&size=Large",
-   "age_days": 4,
-   "score": -375066.731491
+   "age_days": 5,
+   "score": -458993.881474
   },
   {
    "title": "1126. News: Monzo hits $9.4bn valuation, ClearBank makes its US move, and Nubank opens its doors to AI agents",
@@ -175,8 +159,8 @@
    "source": "Fintech Insider Podcast by 11:FS",
    "kind": "podcast",
    "image": "https://megaphone-images.spotifycdn.com/podcasts/c65df51a-face-11f1-b133-df041c03bb99/image/c47aa965734e9f3aa9456313eea9bb12.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "age_days": 11,
-   "score": -956466.731491
+   "age_days": 12,
+   "score": -1040393.881474
   },
   {
    "title": "How to Build Wealth with Mutual Funds: SIPs, Investing Mistakes and More",
@@ -184,8 +168,8 @@
    "source": "Paisa Vaisa with Anupam Gupta",
    "kind": "podcast",
    "image": "https://www.omnycontent.com/d/clips/e0dce4b3-2eb8-48cb-822c-af1d00e03e20/b3d9fccc-662e-4aa7-a14a-af4e0097d44b/8794787a-579f-41c7-ac32-b51f0146277f/image.jpg?t=1797191810&size=Large",
-   "age_days": 11,
-   "score": -979866.731491
+   "age_days": 12,
+   "score": -1063793.881474
   },
   {
    "title": "A White-Collar Job Apocalypse Is Coming... The Firing Starts Next Year",
@@ -194,7 +178,7 @@
    "kind": "podcast",
    "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/5b/6a/13/5b6a1314-3e95-57e2-0889-fb4f40ef4b83/mza_1508798140839469883.jpg/600x600bb.jpg",
    "age_days": 12,
-   "score": -1037934.731491
+   "score": -1121861.881474
   },
   {
    "title": "5 Keys to Compliant Social Media Marketing for Medicare Distribution",
@@ -202,8 +186,8 @@
    "source": "Best Practices in Insurance Marketing",
    "kind": "podcast",
    "image": "https://content.fameapp.so/uploads/75qznl6q/91b0e360-fac0-11f1-a1cb-8722180845a3/91b0e570-fac0-11f1-a9ac-2731f750d843.png",
-   "age_days": 13,
-   "score": -1190466.731491
+   "age_days": 14,
+   "score": -1274393.881474
   }
  ],
  "feed_status": [
@@ -275,7 +259,7 @@
   {
    "name": "Google News: BFSI marketing India",
    "ok": true,
-   "note": "3 items"
+   "note": "2 items"
   },
   {
    "name": "Google News: bank advertising campaign India",
@@ -285,12 +269,12 @@
   {
    "name": "Google News: insurance brand campaign India",
    "ok": true,
-   "note": "15 items"
+   "note": "14 items"
   },
   {
    "name": "Google News: fintech brand campaign India",
    "ok": true,
-   "note": "3 items"
+   "note": "4 items"
   },
   {
    "name": "Google News: mutual fund advertising India",
@@ -310,7 +294,7 @@
   {
    "name": "Google News: AI in BFSI marketing",
    "ok": true,
-   "note": "15 items"
+   "note": "11 items"
   },
   {
    "name": "Google News: BFSI brand trust",
@@ -319,8 +303,8 @@
   },
   {
    "name": "Google News: ASCI financial advertising",
-   "ok": true,
-   "note": "2 items"
+   "ok": false,
+   "note": "no entries (blocked or wrong link)"
   },
   {
    "name": "YouTube: Economic Times",
